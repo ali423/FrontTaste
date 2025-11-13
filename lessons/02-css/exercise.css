@@ -1,0 +1,107 @@
+/* 
+    🎯 تمرین: استایل صفحه لندینگ
+    
+    راهنما:
+    - از رنگ‌های پیشنهادی استفاده کن
+    - از Flexbox برای چیدمان استفاده کن
+    - hover effect برای دکمه‌ها و کارت‌ها
+    - responsive کن
+    
+    رنگ‌های پیشنهادی:
+    - اصلی: #667eea
+    - ثانویه: #764ba2
+    - متن: #333333
+    - پس‌زمینه: #ffffff
+    - پس‌زمینه ثانویه: #f8f9fa
+*/
+
+/* فونت فارسی */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap');
+
+/* TODO: استایل‌های پایه */
+* {
+    /* TODO: margin, padding, box-sizing */
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    /* TODO: سایر استایل‌های body */
+}
+
+.container {
+    /* TODO: عرض ماکزیمم، مارجین خودکار، پدینگ */
+}
+
+/* TODO: استایل Header */
+.header {
+    /* TODO: پس‌زمینه، رنگ، پدینگ */
+}
+
+.logo {
+    /* TODO: سایز فونت، ضخامت */
+}
+
+.nav {
+    /* TODO: Flexbox برای چیدمان لینک‌ها */
+}
+
+.nav a {
+    /* TODO: رنگ، text-decoration، padding، hover effect */
+}
+
+/* TODO: استایل Hero Section */
+.hero {
+    /* TODO: پس‌زمینه گرادیانت، رنگ، پدینگ، text-align */
+}
+
+.hero h1 {
+    /* TODO: سایز فونت، margin */
+}
+
+.hero-subtitle {
+    /* TODO: سایز فونت، opacity */
+}
+
+.btn-cta {
+    /* TODO: پس‌زمینه، رنگ، padding، border-radius، hover effect */
+}
+
+/* TODO: استایل Features Section */
+.features {
+    /* TODO: پدینگ، پس‌زمینه */
+}
+
+.features h2 {
+    /* TODO: text-align، رنگ، margin */
+}
+
+.features-grid {
+    /* TODO: Flexbox یا Grid برای چیدمان کارت‌ها */
+}
+
+.feature-card {
+    /* TODO: پس‌زمینه، پدینگ، border-radius، shadow، hover effect */
+}
+
+.feature-icon {
+    /* TODO: سایز فونت، margin */
+}
+
+.feature-card h3 {
+    /* TODO: رنگ، margin */
+}
+
+.feature-card p {
+    /* TODO: رنگ، line-height */
+}
+
+/* TODO: استایل Footer */
+.footer {
+    /* TODO: پس‌زمینه، رنگ، text-align، padding */
+}
+
+/* TODO: Responsive */
+@media (max-width: 768px) {
+    /* TODO: استایل‌های موبایل */
+}
+

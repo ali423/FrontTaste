@@ -1,0 +1,65 @@
+/* 
+    🎯 تمرین: استایل ماشین حساب
+    
+    راهنما:
+    - یک طراحی زیبا و کاربرپسند
+    - Grid برای چیدمان دکمه‌ها
+    - رنگ‌های متفاوت برای عملگرها
+    - hover effects
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* TODO: استایل ماشین حساب */
+.calculator {
+    /* TODO: پس‌زمینه، پدینگ، border-radius، shadow */
+}
+
+.calculator h2 {
+    /* TODO: رنگ، text-align، margin */
+}
+
+/* TODO: استایل صفحه نمایش */
+.display {
+    /* TODO: پس‌زمینه، رنگ، padding، font-size، text-align */
+}
+
+/* TODO: استایل دکمه‌ها */
+.buttons {
+    /* TODO: Grid با ۴ ستون */
+}
+
+.btn {
+    /* TODO: پس‌زمینه، رنگ، border، padding، font-size، cursor */
+    /* TODO: hover effect */
+}
+
+/* TODO: استایل‌های خاص برای عملگرها، clear، equals */
+.operator {
+    /* TODO: رنگ متفاوت */
+}
+
+.clear {
+    /* TODO: رنگ قرمز */
+}
+
+.equals {
+    /* TODO: رنگ سبز */
+}
+

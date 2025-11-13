@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامه آب و هوا</title>
+    <link rel="stylesheet" href="template.css">
+</head>
+<body>
+    <div class="container">
+        <!-- عنوان -->
+        <h1 class="title">🌤️ برنامه آب و هوا</h1>
+        
+        <!-- بخش جستجو -->
+        <div class="search-box">
+            <!-- TODO: اینپوت جستجو -->
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input"
+                placeholder="🔍 نام شهر را جستجو کنید..."
+            >
+            <!-- TODO: دکمه جستجو -->
+            <button id="searchBtn" class="search-btn">جستجو</button>
+        </div>
+        
+        <!-- TODO: دکمه موقعیت فعلی (اختیاری) -->
+        <button id="locationBtn" class="location-btn">
+            📍 استفاده از موقعیت فعلی
+        </button>
+        
+        <!-- لودینگ -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>در حال دریافت اطلاعات...</p>
+        </div>
+        
+        <!-- پیام خطا -->
+        <div id="error" class="error hidden"></div>
+        
+        <!-- کارت آب و هوا -->
+        <div id="weatherCard" class="weather-card hidden">
+            <!-- TODO: نام شهر و کشور -->
+            <h2 class="city-name">
+                <span id="cityName">-</span>
+                <span id="countryFlag"></span>
+            </h2>
+            
+            <!-- TODO: آیکون آب و هوا -->
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+            
+            <!-- TODO: دما -->
+            <div class="temperature">
+                <span id="temp">-</span>°C
+            </div>
+            
+            <!-- TODO: توضیحات -->
+            <div class="description" id="description">-</div>
+            
+            <!-- TODO: اطلاعات اضافی -->
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-icon">💧</div>
+                    <div class="detail-value" id="humidity">-</div>
+                    <div class="detail-label">رطوبت</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">💨</div>
+                    <div class="detail-value" id="windSpeed">-</div>
+                    <div class="detail-label">سرعت باد</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">👁️</div>
+                    <div class="detail-value" id="visibility">-</div>
+                    <div class="detail-label">دید</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="template.js"></script>
+</body>
+</html>
+

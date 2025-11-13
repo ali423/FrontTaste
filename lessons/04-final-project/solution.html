@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامه آب و هوا - راه حل</title>
+    <link rel="stylesheet" href="solution.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🌤️ برنامه آب و هوا</h1>
+        
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input"
+                placeholder="🔍 نام شهر را جستجو کنید..."
+            >
+            <button id="searchBtn" class="search-btn">جستجو</button>
+        </div>
+        
+        <button id="locationBtn" class="location-btn">
+            📍 استفاده از موقعیت فعلی
+        </button>
+        
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>در حال دریافت اطلاعات...</p>
+        </div>
+        
+        <div id="error" class="error hidden"></div>
+        
+        <div id="weatherCard" class="weather-card hidden">
+            <h2 class="city-name">
+                <span id="cityName">-</span>
+                <span id="countryFlag"></span>
+            </h2>
+            
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+            
+            <div class="temperature">
+                <span id="temp">-</span>°C
+            </div>
+            
+            <div class="description" id="description">-</div>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-icon">💧</div>
+                    <div class="detail-value" id="humidity">-</div>
+                    <div class="detail-label">رطوبت</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">💨</div>
+                    <div class="detail-value" id="windSpeed">-</div>
+                    <div class="detail-label">سرعت باد</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">👁️</div>
+                    <div class="detail-value" id="visibility">-</div>
+                    <div class="detail-label">دید</div>
+                </div>
+            </div>
+            
+            <div class="extra-info">
+                <div class="info-row">
+                    <span>حداکثر:</span>
+                    <span id="tempMax">-</span>°C
+                </div>
+                <div class="info-row">
+                    <span>حداقل:</span>
+                    <span id="tempMin">-</span>°C
+                </div>
+                <div class="info-row">
+                    <span>احساس دما:</span>
+                    <span id="feelsLike">-</span>°C
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>ساخته شده | داده‌ها از OpenWeatherMap</p>
+        </div>
+    </div>
+
+    <script src="solution.js"></script>
+</body>
+</html>
+

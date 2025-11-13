@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تبریک! 🎉</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        
+        .emoji {
+            font-size: 6em;
+            margin-bottom: 30px;
+            animation: bounce 2s ease infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            font-size: 1.5em;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        
+        .achievement {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: right;
+        }
+        
+        .achievement h2 {
+            color: #333;
+            margin-bottom: 20px;
+            border-right: 4px solid #667eea;
+            padding-right: 15px;
+        }
+        
+        .achievement ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .achievement li {
+            padding: 10px 0;
+            font-size: 1.2em;
+            color: #666;
+        }
+        
+        .achievement li:before {
+            content: "✅ ";
+            margin-left: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            gap: 20px;
+        }
+        
+        .stat {
+            flex: 1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+        }
+        
+        .stat-label {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+        
+        .next-steps {
+            background: #fff3cd;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: right;
+        }
+        
+        .next-steps h2 {
+            color: #856404;
+            margin-bottom: 20px;
+        }
+        
+        .next-steps ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .next-steps li {
+            padding: 10px 0;
+            color: #856404;
+            font-size: 1.1em;
+        }
+        
+        .next-steps li:before {
+            content: "👉 ";
+            margin-left: 10px;
+        }
+        
+        .quote {
+            font-size: 1.5em;
+            color: #667eea;
+            font-style: italic;
+            margin: 40px 0;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-right: 4px solid #667eea;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        
+        .btn {
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Vazirmatn', sans-serif;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #667eea;
+            position: absolute;
+            animation: confetti-fall 3s ease-out forwards;
+        }
+        
+        @keyframes confetti-fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🎉</div>
+        
+        <h1>تبریک میگم! 🎊</h1>
+        <p class="subtitle">شما با موفقیت دوره را به پایان رساندید!</p>
+        
+        <div class="achievement">
+            <h2>🏆 دستاوردهای شما</h2>
+            <ul>
+                <li>یاد گرفتی HTML چیه و چطوری ساختار صفحه رو بسازی</li>
+                <li>یاد گرفتی با CSS صفحات زیبا طراحی کنی</li>
+                <li>یاد گرفتی با JavaScript صفحات رو تعاملی کنی</li>
+                <li>با API واقعی کار کردی و داده دریافت کردی</li>
+                <li>یک پروژه کامل و کاربردی ساختی</li>
+            </ul>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">4</div>
+                <div class="stat-label">مرحله تکمیل شده</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">3</div>
+                <div class="stat-label">تکنولوژی یاد گرفته</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">1</div>
+                <div class="stat-label">پروژه واقعی ساخته شده</div>
+            </div>
+        </div>
+        
+        <div class="quote">
+            "هر کاری که امروز انجام میدی، دیروز غیرممکن بود."
+        </div>
+        
+        <div class="next-steps">
+            <h2>💡 مراحل بعدی</h2>
+            <ul>
+                <li>اگه فرانت‌اند بهت خوش اومد، React یا Vue رو شروع کن</li>
+                <li>پروژه‌های شخصی بساز و توی GitHub بذار</li>
+                <li>در جامعه فعال شو و با دیگران ارتباط برقرار کن</li>
+                <li>هر روز یکم کد بنویس و تمرین کن</li>
+                <li>از کدنویسی لذت ببر! 🚀</li>
+            </ul>
+        </div>
+        
+        <div class="buttons">
+            <a href="index.html" class="btn btn-primary">بازگشت به صفحه اصلی</a>
+            <a href="FEEDBACK.md" class="btn btn-secondary">ارسال بازخورد</a>
+        </div>
+        
+        <div style="margin-top: 40px; color: #999;">
+            <p>ساخته شده برای یادگیرندگان فرانت‌اند</p>
+            <p style="margin-top: 10px;">موفق باشی در سفرت! ✨</p>
+        </div>
+    </div>
+    
+    <script>
+        // ایجاد confetti
+        function createConfetti() {
+            const colors = ['#667eea', '#764ba2', '#2ecc71', '#f39c12', '#e74c3c'];
+            
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDelay = Math.random() * 3 + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 3000);
+                }, i * 30);
+            }
+        }
+        
+        // اجرای confetti
+        createConfetti();
+        
+        // هر 5 ثانیه یکبار
+        setInterval(createConfetti, 5000);
+        
+        console.log('🎉 تبریک! شما دوره را تکمیل کردید!');
+        console.log('🚀 آماده برای ماجراجویی بعدی؟');
+    </script>
+</body>
+</html>
+
